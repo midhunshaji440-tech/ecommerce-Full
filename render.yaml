@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: ecommerce-backend
+    runtime: node
+    rootDir: ecommerce-backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_EXPIRES_IN
+        value: 1d
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false

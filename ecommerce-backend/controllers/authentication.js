@@ -95,10 +95,6 @@ export const login = async (req, res) => {
         const user = await User.findOne({
             email: email.toLowerCase().trim()
         });
-        console.log("LOGIN USER:", user);
-console.log("LOGIN ROLE:", user?.role);
-console.log("LOGIN ID:", user?._id);
-
         if (!user) {
             return res.status(401).json({
                 message: 'Invalid email or password'

@@ -1,0 +1,8 @@
+{
+  "installCommand": "npm install --prefix ecommerce-frontend",
+  "buildCommand": "npm run build --prefix ecommerce-frontend",
+  "outputDirectory": "ecommerce-frontend/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

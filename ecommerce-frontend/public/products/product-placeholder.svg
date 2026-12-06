@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" fill="none">
+  <rect width="800" height="900" fill="#f2ede6"/>
+  <circle cx="400" cy="380" r="148" fill="#e7ddd1"/>
+  <path d="M333 420v-54c0-37 30-67 67-67s67 30 67 67v54m-160 0h186v104H307V420Z" stroke="#9f573f" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="630" text-anchor="middle" fill="#263b55" font-family="Arial,sans-serif" font-size="25" letter-spacing="5">SEREIN GOODS</text>
+</svg>
