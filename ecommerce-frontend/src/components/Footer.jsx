@@ -1,4 +1,5 @@
 import { Container } from "react-bootstrap";
+import { Link } from "react-router-dom";
 
 function Footer() {
   return (
@@ -6,17 +7,19 @@ function Footer() {
       <Container>
         <div className="footer-inner">
           <div>
-            <a className="footer-brand" href="/">
+            <Link className="footer-brand" to="/">
               Serein<span>.</span>
-            </a>
+            </Link>
             <p>Thoughtful finds for better living.</p>
           </div>
+
           <nav className="footer-links">
-            <a href="/products">Shop</a>
-            <a href="/contact">Contact</a>
-            <a href="/orders">My orders</a>
+            <Link to="/products">Shop</Link>
+            <Link to="/contact">Contact</Link>
+            <Link to="/orders">My orders</Link>
           </nav>
         </div>
+
         <div className="footer-bottom">
           © {new Date().getFullYear()} Serein. Considered living, every day.
         </div>
