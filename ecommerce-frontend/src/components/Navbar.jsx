@@ -42,12 +42,16 @@ export default function NavigationBar() {
             <Nav.Link as={NavLink} to="/cart">
               Shopping bag
             </Nav.Link>
-            <Nav.Link as={NavLink} to="/login">
-              Sign in
-            </Nav.Link>
-            <Nav.Link as={NavLink} to="/register">
-              Create account
-            </Nav.Link>
+            {!isAuthenticated && (
+              <>
+                <Nav.Link as={NavLink} to="/login">
+                  Sign in
+                </Nav.Link>
+                <Nav.Link as={NavLink} to="/register">
+                  Create account
+                </Nav.Link>
+              </>
+            )}
           </Nav>
           <div className="nav-actions">
             <Link
